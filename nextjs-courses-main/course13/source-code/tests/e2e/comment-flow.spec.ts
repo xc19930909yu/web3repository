@@ -15,16 +15,16 @@ test('访客可以成功发布评论', async ({ page }) => {
     await expect(page.getByText('评论发布成功！')).toBeVisible()
 })
 
-test('test', async ({ page }) => {
-  await page.goto('http://localhost:3000/posts/hello-world');
-  await page.locator('html').click();
-  await expect(page.getByRole('button', { name: '发布评论' })).toBeVisible();
-  await page.getByText('这里是文章内容').click();
-  await page.getByText('文章: 这里是文章内容...发布评论').click();
-  await page.getByRole('form').click();
-  await page.getByRole('textbox', { name: 'comment-input' }).click();
-  await page.getByRole('textbox', { name: 'comment-input' }).fill('输入评论');
-  await page.getByText('输入评论发布评论').click();
-  await page.locator('html').click();
-  await page.getByRole('button', { name: '发布评论' }).click();
-});
+// test('test', async ({ page }) => {
+//   await page.goto('http://localhost:3000/posts/hello-world');
+//   await page.locator('html').click();
+//   await expect(page.getByRole('button', { name: '发布评论' })).toBeVisible();
+//   await page.getByText('这里是文章内容').click();
+//   await page.getByText('文章: 这里是文章内容...发布评论').click();
+//   await page.getByRole('form').click();
+//   await page.getByRole('textbox', { name: 'comment-input' }).click();
+//   await page.getByRole('textbox', { name: 'comment-input' }).fill('输入评论');
+//   await page.getByText('输入评论发布评论').click();
+//   await page.locator('html').click();
+//   await page.getByRole('button', { name: '发布评论' }).click();
+// });
