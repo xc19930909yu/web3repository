@@ -1,0 +1,17 @@
+{
+  // --- i18n Ally（需安装扩展：Lokalise i18n Ally）---
+  // 工作区根为 course14 时使用 source-code/messages；若单独打开 source-code 文件夹，改为 ["messages"]
+  "i18n-ally.localesPaths": ["source-code/messages"],
+  "i18n-ally.keystyle": "nested",
+  // 不要写死 displayLanguage，否则 i18n Ally 状态栏切换预览语言不生效
+  "i18n-ally.sourceLanguage": "en",
+  "i18n-ally.enabledFrameworks": ["next-intl", "react"],
+  "i18n-ally.pathMatcher": "{locale}.json",
+  "i18n-ally.editor.preferEditor": true,
+  "i18n-ally.usage.scanningIgnore": [
+    "node_modules",
+    ".next",
+    "dist",
+    "build"
+  ]
+}
