@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "client-only": "^0.0.1",
+    "server-only": "^0.0.1"
+  }
+}
